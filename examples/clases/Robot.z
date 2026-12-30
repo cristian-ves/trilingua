@@ -1,0 +1,12 @@
+public class Robot {
+    private String nombre;
+
+    public Robot(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public void saludar() {
+        print("A Zetarian object says hi, ");
+        println(this.nombre);
+    }
+}

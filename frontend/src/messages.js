@@ -1,6 +1,6 @@
 // Every user-visible sentence of the interface lives here so wording stays consistent across the flow.
 export const MSG = {
-  brand: 'Contacto Alien',
+  brand: 'Trilingua',
   backendDown: 'The backend is not responding. Start it and try again.',
   backendUp: 'Backend connected',
   backendDownShort: 'Backend not responding',
