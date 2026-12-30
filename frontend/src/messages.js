@@ -1,9 +1,9 @@
 // Every user-visible sentence of the interface lives here so wording stays consistent across the flow.
 export const MSG = {
   brand: 'Trilingua',
-  backendDown: 'The backend is not responding. Start it and try again.',
+  backendDown: 'The free-tier server is waking up. The first load can take about a minute.',
   backendUp: 'Backend connected',
-  backendDownShort: 'Backend not responding',
+  backendDownShort: 'Server waking up',
   backendChecking: 'Checking backend',
   runDisabled: 'Open a .pig file to run it',
   runTip: (name) => `Compile and run ${name}`,
