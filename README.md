@@ -4,6 +4,24 @@ A web IDE and compiler for three invented languages that work together in one pr
 
 **Live demo:** https://trilingua.netlify.app (the backend sleeps when idle, so the first request can take about a minute)
 
+## Screenshots
+
+**Compile and run a program written in all three languages**
+
+![Compile and run a program written in all three languages](docs/screenshots/run.jpg)
+
+**Semantic errors with their line and column**
+
+![Semantic errors with their line and column](docs/screenshots/errors.jpg)
+
+**Generated intermediate code (quadruples)**
+
+![Generated intermediate code (quadruples)](docs/screenshots/quadruples.jpg)
+
+**Generated RISC-V 64-bit assembly**
+
+![Generated RISC-V 64-bit assembly](docs/screenshots/assembly.jpg)
+
 ## The three languages
 
 | Language | File | Style |
